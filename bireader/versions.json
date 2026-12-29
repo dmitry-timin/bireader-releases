@@ -1,8 +1,22 @@
 {
   "schema": 1,
-  "repo": "dmitry-timin/releases",
-  "latest": "1.55.78",
+  "repo": "dmitry-timin/bireader-releases",
+  "latest": "1.58.86",
   "releases": [
+    {
+      "version": "1.58.86",
+      "tag": "v1.58.86",
+      "date": "2026-12-29",
+      "prerelease": false,
+      "notes": "## Не выпущено\n\n- WebLitera: заменённый перевод можно снова скачать из каталога; в карточке книги видны автопереводы и доступна связка книг\n- Режим отображения переведённого текста перенесён в меню книги; режим «По абзацам» доступен для любых двуязычных пар и поддерживает ручное выравнивание абзацев\n- Раздельная загрузка словарей Wikdict и FreeDict с показом прогресса установки\n- Исправление ошибок, улучшение производительности",
+      "assets": {
+        "windowsSetup": "BiReader-1.58.86-windows-x64-setup.exe",
+        "windowsPortable": "BiReader-1.58.86-windows-x64.zip",
+        "linuxDeb": "bireader_1.58.86_amd64.deb",
+        "linuxTarGz": "BiReader-1.58.86-linux-x64.tar.gz",
+        "sha256": "SHA256SUMS.txt"
+      }
+    },
     {
       "version": "1.55.78",
       "tag": "v1.55.78",
